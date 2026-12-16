@@ -41,12 +41,15 @@
 ExportedObj/
 .consulo/
 *.csproj
+*.vcxproj
+*.dir
 *.unityproj
 *.sln
 *.slnx
 *.suo
 *.tmp
 *.user
+*.userosscache
 *.userprefs
 *.pidb
 *.booproj
@@ -55,7 +58,35 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
-.vsconfig
+*.VC.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.cache
+*.vsidx
+/[Bb]uild[Ll]og.*
+/[Ii]PPSW.*
+
+# Visual Studio cache / build outputs (C++ toolchain, IL2CPP native builds)
+/[Dd]ebug/
+/[Rr]elease/
+/x64/
+/[Aa][Rr][Mm]/
+/[Aa][Rr][Mm]64/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.ilk
+*.exp
+*.pch
+*.lib
+*.obj
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.idb
+*.ncb
 
 # Unity3D generated meta files
 *.pidb.meta
